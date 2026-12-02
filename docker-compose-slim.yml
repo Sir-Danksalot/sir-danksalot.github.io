@@ -7,6 +7,7 @@ services:
       - 8080:8080
       - 35729:35729
     volumes:
-      - .:/srv/jekyll
+      - .:/srv/jekyll:z
+#      - ./_config.yml:/srv/jekyll/_config.yml:z
     environment:
       - JEKYLL_ENV=development
