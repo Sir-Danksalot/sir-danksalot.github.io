@@ -167,7 +167,7 @@ ninja.data = [{
         title: 'Work',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.uibk.ac.at/mathematik/personal/areeb", "_blank");
+          window.open("https://www.ntu.edu.sg/computing", "_blank");
         },
       },{
         id: 'social-scholar',
