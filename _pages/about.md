@@ -2,16 +2,16 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Personal website of Areeb Shah Mohammed, doctoral student at the <a href='https://www.uibk.ac.at/mathematik/personal/areeb/'>Universität Innsbruck</a>
+subtitle: Personal website of Areeb Shah Mohammed, researcher at the <a href='https://www.ntu.edu.sg/computing'>Nanyang Technological University</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Office 2N15</p>
-    <p>Technikerstraße 21a (ICT Building)</p>
-    <p>6020 Innsbruck, Austria</p>
+    <p>Research Lab 1</p>
+    <p>50 Nanyang Ave, Block N 4</p>
+    <p>Singapore 639798</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -29,13 +29,14 @@ latest_posts:
 
 ### Hello World!
 
-I am a doctoral student at the [Universität Innsbruck](https://www.uibk.ac.at/en/), working in the [Department of Mathematics](https://www.uibk.ac.at/mathematik/index.html.en).
-I am generally interested in category theory and its applications, and I currently work in categorical probability under the guidance of [Tobias Fritz](http://tobiasfritz.science/).
+I am a researcher at the [Nanyang Technological University](https://www.ntu.edu.sg), working in the [College of Computing and Data Science](https://www.ntu.edu.sg/computing).
+I am generally interested in category theory and its applications, and I currently work on applying categorical probability to machine learning with [Rob Cornish](https://jrmcornish.github.io/).
 I am also interested in other work with categorical themes, such as probabilistic programming, denotational semantics and type theory.
 
 If that got your interest, you can find my current research statement [here]({%link assets/pdf/researchStatement.pdf %}).
 
 Academics aside, I enjoy reading and listening to music or podcasts (particularly when I'm engaged in "grunt" work).
 
-I completed a Master degree in Mathematics at the [Universität Regensburg](http://tobiasfritz.science/) under the supervision of [Denis-Charles Cisinski](https://cisinski.app.uni-regensburg.de/).
+My PhD is on categorical probability at the [Universität Innsbruck](https://www.uibk.ac.at/) under the guidance of [Tobias Fritz](http://tobiasfritz.science/).
+I completed a Master degree in Mathematics at the [Universität Regensburg](https://www.uni-regensburg.de/) under the supervision of [Denis-Charles Cisinski](https://cisinski.app.uni-regensburg.de/).
 I earned my Bachelors degree from the [Chennai Mathematical Institute](https://www.cmi.ac.in/).
